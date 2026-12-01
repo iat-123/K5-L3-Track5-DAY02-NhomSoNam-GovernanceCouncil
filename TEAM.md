@@ -11,7 +11,7 @@ Phân công theo bảy vai trong [hồ sơ CaseCo](docs/handouts/01-ho-so-caseco
 |---:|---|---|---|---|---|
 | 1 | iat-123 | Trần Văn Tài | 2A202603506 | Chủ tịch hội đồng (Trưởng văn phòng governance) | Điều hành phiên họp, đặt câu hỏi làm rõ các tín hiệu leo thang, tổng hợp ý kiến và xác nhận kết luận riêng cho hai phần A/B. |
 | 2 | doanlong9304 | | | Trưởng Marketing | Trình bày mục tiêu, phạm vi sử dụng dữ liệu và lợi ích dự kiến của MKT-07; giải trình và bổ sung phương án theo yêu cầu của phiên họp. |
-| 3 | daothithuphuong-1801 | Đào Thị Thu Phương | 2A202603457 | Trưởng khối Vận hành (owner dữ liệu chuyến đi) | Làm rõ mục đích sử dụng dữ liệu chuyến đi, tác động đến hành khách và trách nhiệm xử lý khiếu nại; góp ý các điều kiện kiểm soát. |
+| 3 | daothithuphuong-1801 | | | Trưởng khối Vận hành (owner dữ liệu chuyến đi) | Làm rõ mục đích sử dụng dữ liệu chuyến đi, tác động đến hành khách và trách nhiệm xử lý khiếu nại; góp ý các điều kiện kiểm soát. |
 | 4 | CapybaraSlayer96| Đoàn Xuân Duy Bảo | 2A202603858 | Steward dữ liệu chuyến đi | Giải thích ý nghĩa và chất lượng các trường dữ liệu; nêu giới hạn của dữ liệu và cách kiểm tra danh sách khách được lựa chọn. |
 | 5 | duhocsinh4to10 | | | DPO (nhân sự bảo vệ dữ liệu cá nhân) | Đối chiếu yêu cầu pháp lý, phạm vi đồng ý và nghĩa vụ đánh giá tác động; chỉ rõ căn cứ và những thông tin cần xác minh. |
 | 6 | nguyenkhoinguyen07122005-cpu| | | Trưởng Data Engineering (custodian) | Đánh giá khả năng thực hiện; đề xuất phân quyền, ghi log, kiểm soát xuất dữ liệu và cơ chế dừng hoặc thu hồi truy cập. |
