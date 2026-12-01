@@ -9,7 +9,7 @@ Phân công theo bảy vai trong [hồ sơ CaseCo](docs/handouts/01-ho-so-caseco
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | iat-123| | | Chủ tịch hội đồng (Trưởng văn phòng governance) | Điều hành phiên họp, đặt câu hỏi làm rõ các tín hiệu leo thang, tổng hợp ý kiến và xác nhận kết luận riêng cho hai phần A/B. |
+| 1 | iat-123 | Trần Văn Tài | 2A202603506 | Chủ tịch hội đồng (Trưởng văn phòng governance) | Điều hành phiên họp, đặt câu hỏi làm rõ các tín hiệu leo thang, tổng hợp ý kiến và xác nhận kết luận riêng cho hai phần A/B. |
 | 2 | doanlong9304 | | | Trưởng Marketing | Trình bày mục tiêu, phạm vi sử dụng dữ liệu và lợi ích dự kiến của MKT-07; giải trình và bổ sung phương án theo yêu cầu của phiên họp. |
 | 3 | daothithuphuong-1801 | Đào Thị Thu Phương | 2A202603457 | Trưởng khối Vận hành (owner dữ liệu chuyến đi) | Làm rõ mục đích sử dụng dữ liệu chuyến đi, tác động đến hành khách và trách nhiệm xử lý khiếu nại; góp ý các điều kiện kiểm soát. |
 | 4 | CapybaraSlayer96| Đoàn Xuân Duy Bảo | 2A202603858 | Steward dữ liệu chuyến đi | Giải thích ý nghĩa và chất lượng các trường dữ liệu; nêu giới hạn của dữ liệu và cách kiểm tra danh sách khách được lựa chọn. |
@@ -20,6 +20,11 @@ Phân công theo bảy vai trong [hồ sơ CaseCo](docs/handouts/01-ho-so-caseco
 ## INDIVIDUAL
 
 Mỗi thành viên ghi một việc cụ thể mình đã đóng góp và một điều học được. Bài reflection cá nhân nộp riêng trên LMS.
+
+### iat-123 · Chủ tịch hội đồng (Trưởng văn phòng governance)
+
+- **Phần tôi đã đóng góp:** Trong vai Chủ tịch hội đồng, tôi mở phiên, đọc nghị trình hồ sơ MKT-07 và nhắc lại quy chế bốn tầng quyết định trước khi mời Marketing trình bày. Tôi tách hồ sơ thành hai phần A và B để xem xét riêng, mời lần lượt từng thành viên làm rõ các điểm còn thiếu, rồi đối chiếu bốn tín hiệu leo thang cho từng phần. Cuối phiên, tôi chốt kết luận cho từng phần: Phần A trả lại hồ sơ (biên bản 0002), Phần B từ chối phương án nhận 15.000 đồng/khách (biên bản 0003). Cả hai biên bản do Chủ tịch hội đồng dữ liệu ký, có người thực hiện và thời hạn cho từng điều kiện, và cùng ngày xem lại 14/12/2026.
+- **Điều tôi học được:** Trước buổi này tôi nghĩ Chủ tịch chỉ điều hành cuộc họp rồi chốt duyệt hoặc không duyệt. Ở MKT-07, Marketing muốn duyệt cả hai phần ngay để triển khai từ 15/12, và tôi thấy nếu chỉ có hai lựa chọn đó thì rất khó chốt. Tôi hiểu ra quyết định còn có nhiều loại khác: Phần A được trả lại để bổ sung bằng chứng, Phần B bị từ chối phương án nhận tiền. Mỗi kết quả đều đi kèm điều kiện có người làm, có hạn và có ngày xem lại. Nhờ vậy, Chủ tịch không phải chọn giữa chiều theo kinh doanh và chặn hẳn, mà chỉ ra được cần bổ sung gì thì mới xét lại.
 
 ### nguyenkhoinguyen07122005-cpu · Trưởng Data Engineering (custodian)
 
