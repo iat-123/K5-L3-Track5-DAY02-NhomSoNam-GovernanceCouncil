@@ -21,6 +21,11 @@ Phân công theo bảy vai trong [hồ sơ CaseCo](docs/handouts/01-ho-so-caseco
 
 Mỗi thành viên ghi một việc cụ thể mình đã đóng góp và một điều học được. Bài reflection cá nhân nộp riêng trên LMS.
 
+### nguyenkhoinguyen07122005-cpu · Trưởng Data Engineering (custodian)
+
+- **Phần tôi đã đóng góp:** Trong vai Trưởng Data Engineering, tôi trình bày phương án kỹ thuật cho hai phần của MKT-07. Với Phần A, tôi đề xuất lọc khách theo tuyến và tần suất ngay trong quy trình nội bộ, chỉ đưa danh sách tối thiểu sang hệ thống gửi SMS, có giới hạn quyền truy cập, ghi log và kiểm soát việc xuất dữ liệu. Với Phần B, tôi nêu rõ hệ thống không tạo hoặc xuất danh sách thông tin cá nhân cho đối tác khi chưa có phương án được Hội đồng xem xét lại. Trong phần thảo luận, tôi đặt câu hỏi về cách kiểm chứng việc giới hạn quyền, ghi log, thu hồi truy cập và dừng xử lý; các ý này trở thành điều kiện số 3 giao cho Data Engineering trong cả hai biên bản 0002 và 0003.
+- **Điều tôi học được:** Custodian là người làm và người được hỏi ý kiến (R hoặc C), không phải người ký (A): tôi biết hệ thống làm được gì và mất bao lâu, nhưng việc dữ liệu được dùng cho mục đích nào thì phải do owner hoặc chủ tịch hội đồng quyết. Một phương án kỹ thuật tốt (lọc trong công cụ, không xuất bảng thô) giúp giảm rủi ro, nhưng không thay thế được căn cứ pháp lý hay sự đồng ý của khách.
+
 ### ngocsangnguyen · Quan sát viên
 
 - **Phần tôi đã đóng góp:** Trong vai Quan sát viên, tôi ghi chép và tổng hợp ý chính của các vai khi thảo luận hồ sơ MKT-07, chú ý đến bằng chứng và các tín hiệu leo thang được nêu. Tôi hỗ trợ đối chiếu nội dung hai biên bản A/B với phần thảo luận, rà soát yêu cầu mỗi quyết định có đúng một chức danh ký, mỗi dòng RACI có đúng một A và các điều kiện có người thực hiện, thước đo, thời hạn, ngày xem lại cụ thể. Tôi cũng hỗ trợ ghi nhận những mục còn thiếu để nhóm bổ sung trước khi hoàn thiện bài.
