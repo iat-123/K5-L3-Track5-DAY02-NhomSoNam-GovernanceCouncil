@@ -17,8 +17,10 @@
 
 ## Điều kiện
 
+Các mục dưới đây là điều kiện để xem xét một phương án hợp tác sửa đổi. Quyết định từ chối phương án đổi danh sách lấy tiền vẫn được giữ; việc bỏ khoản tiền chưa tự động cho phép chia sẻ dữ liệu.
+
 1. Trưởng Marketing, trước 10/12/2026, nộp phương án hợp tác sửa đổi, mô tả đầy đủ mục đích, luồng dữ liệu và cơ chế tài chính; không còn việc đổi danh sách dữ liệu cá nhân lấy tiền. Phương án mới phải giải thích nhu cầu của từng trường dữ liệu.
-2. DPO, trước 12/12/2026, lập ý kiến rà soát bằng văn bản, xác định căn cứ xử lý và chia sẻ, yêu cầu về sự đồng ý và tình trạng hồ sơ đánh giá tác động. Nếu phương án mới dựa vào sự đồng ý, 100% người trong danh sách dự kiến chuyển phải có bằng chứng đồng ý phù hợp và kiểm chứng được.
+2. DPO, trước 12/12/2026, lập ý kiến rà soát bằng văn bản, xác định căn cứ xử lý và chia sẻ, yêu cầu về sự đồng ý và tình trạng hồ sơ đánh giá tác động. Nếu phương án mới dựa vào sự đồng ý, 100% người trong danh sách dự kiến chuyển phải có bằng chứng đồng ý kiểm chứng được, ghi rõ loại dữ liệu, mục đích chia sẻ và đối tác nhận dữ liệu; người đã rút lại sự đồng ý phải được loại khỏi danh sách.
 3. Trưởng Data Engineering, trước 11/12/2026, khóa luồng xuất danh sách theo phương án bị từ chối; cung cấp biên bản kiểm thử với 100% yêu cầu xuất thử không được cấp quyền bị chặn, kèm log kiểm tra.
 4. Trưởng khối Vận hành phối hợp DPO và Data Engineering, trước 12/12/2026, bổ sung dự thảo thỏa thuận cho phương án mới: mục đích, người được truy cập, thời hạn lưu trữ, hạn chế chuyển tiếp, xử lý yêu cầu của khách và cách xác nhận xóa dữ liệu. Mỗi nội dung phải có bên chịu trách nhiệm và bằng chứng kiểm tra.
 

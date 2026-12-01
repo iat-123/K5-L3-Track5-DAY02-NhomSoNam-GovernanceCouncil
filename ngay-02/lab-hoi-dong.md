@@ -79,18 +79,20 @@ Nhóm 5 · ngày 2026-12-01 · ví dụ hư cấu ở CaseCo, hồ sơ đề xu�
 
     Phương: Từ 40 khiếu nại đã nêu, Vận hành cần theo dõi chỉ số gì? Ai tiếp nhận khiếu nại và ai hành động khi vượt ngưỡng?
 
-    Với từng phần, nhóm xác định tín hiệu leo thang nào có hoặc không có? Chi tiết nào trong hồ sơ chứng minh? Mời các thành viên nêu lựa chọn và lý do
-    .
-- **Chủ tịch chốt:** Với Phần A, các ý kiến đã nêu gồm chất lượng số điện thoại, phạm vi khách đồng ý nhận khuyến mãi, bảo vệ thông tin tuyến đi và xử lý khiếu nại. Marketing cần làm rõ tính khả thi của mục tiêu tăng trưởng trên tập khách thực tế; các biện pháp kiểm soát cần có bằng chứng kiểm tra.
+    Với từng phần, nhóm xác định tín hiệu leo thang nào có hoặc không có? Chi tiết nào trong hồ sơ chứng minh? Mời các thành viên nêu lựa chọn và lý do.
 
-    Với Phần B, Marketing đã nêu việc rút yêu cầu nhận tiền. Nhóm cần mô tả cụ thể phương án sửa đổi và đối chiếu các yêu cầu về mục đích sử dụng, phạm vi chia sẻ, pháp lý và kiểm soát dữ liệu.
+- **Chủ tịch chốt:** Phần A ở tầng Hội đồng dữ liệu tại thời điểm họp do phạm vi đồng ý và yêu cầu đánh giá tác động còn chưa được xác minh. Kết quả là **Trả lại hồ sơ**, do **Chủ tịch hội đồng dữ liệu** ký biên bản 0002. DPO và Marketing bổ sung bằng chứng trước 10/12/2026; steward báo cáo kiểm tra danh sách trước 11/12/2026; các nội dung kiểm thử và bổ sung còn lại hoàn thành trước 12/12/2026. Chưa triển khai SMS theo đề xuất này.
 
-    Trước khi hoàn tất hai biên bản, đề nghị nhóm xác nhận riêng kết quả, tầng quyết định và một chức danh ký cho từng phần. Mỗi điều kiện phải có người thực hiện, chỉ số hoặc ngưỡng kiểm tra, thời hạn và ngày xem lại.
+    Phần B ở tầng Hội đồng dữ liệu do đưa dữ liệu ra ngoài và vấn đề pháp lý của cơ chế đổi danh sách lấy tiền. Kết quả là **Từ chối** phương án nhận 15.000 đồng/khách, do **Chủ tịch hội đồng dữ liệu** ký biên bản 0003. Marketing nộp phương án sửa đổi trước 10/12/2026; DE xác nhận kiểm soát luồng xuất trước 11/12/2026; DPO và các bên hoàn thiện hồ sơ cần thiết trước 12/12/2026. Không tạo hoặc chuyển danh sách theo phương án bị từ chối.
+
+    Ngày xem lại cả hai hồ sơ là **14/12/2026**. Hoàn thành các điều kiện bổ sung chưa tự động cho phép gửi SMS hoặc chia sẻ dữ liệu. Quan sát viên đối chiếu kết luận này với hai biên bản và bảng RACI.
 
 ## Hai quyết định
 
-- Phần A: `capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md`, người ký: Chủ tịch hội đồng dữ liệu
-- Phần B: `capstone/quyet-dinh/0003-chia-se-doi-tac-bao-hiem.md`, người ký: Chủ tịch hội đồng dữ liệu
+- Phần A: `capstone/quyet-dinh/0002-sms-khuyen-mai-theo-tuyen.md`; tầng: Hội đồng dữ liệu; kết quả: Trả lại hồ sơ; người ký: Chủ tịch hội đồng dữ liệu; ngày xem lại: 14/12/2026.
+- Phần B: `capstone/quyet-dinh/0003-chia-se-doi-tac-bao-hiem.md`; tầng: Hội đồng dữ liệu; kết quả: Từ chối phương án nhận 15.000 đồng/khách; người ký: Chủ tịch hội đồng dữ liệu; ngày xem lại: 14/12/2026.
+
+Hai phần cùng tầng trong hồ sơ hiện tại nhưng có căn cứ leo thang khác nhau: A còn vấn đề pháp lý chưa xác minh; B có việc chuyển dữ liệu ra ngoài và cơ chế đổi danh sách lấy tiền. Việc dùng SMS nội bộ không mặc nhiên thuộc Hội đồng; khi các vấn đề được xác minh, phải đối chiếu lại với thẩm quyền của Owner.
 
 ## RACI 5 quyết định
 
@@ -98,19 +100,21 @@ Nhóm 5 · ngày 2026-12-01 · ví dụ hư cấu ở CaseCo, hồ sơ đề xu�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Đổi hệ số cước theo tuyến |  | I | A | C | C | C |  | R |
 | Đổi đơn vị tiền hoặc cách tổng hợp doanh thu theo kênh |  | I | C | A | C | R |  | R |
-| Dùng số điện thoại hành khách cho SMS khuyến mãi |  | I | A |  | R | R | C | R |
-| Chia sẻ dữ liệu chuyến đi cho đối tác bên ngoài | I | A | C | C | R | C | C | R |
+| Dùng số điện thoại hành khách cho SMS khuyến mãi | I | A | C |  | R | R | C | R |
+| Chia sẻ dữ liệu chuyến đi cho đối tác bên ngoài | I | A | C |  | R | C | C | R |
 | Mua công cụ catalog 2 tỷ đồng mỗi năm | A | R | C | C | C | C |  | R |
 
 TGĐ tổng giám đốc · CT HĐ chủ tịch hội đồng dữ liệu · TK VH, TK TC trưởng khối Vận hành, Tài chính · MKT trưởng Marketing · Steward steward của mảng · DE trưởng Data Engineering.
+
+RACI áp dụng cho phạm vi hồ sơ tại phiên họp 01/12/2026. Dòng SMS phản ánh việc hồ sơ hiện đang được Hội đồng trả lại để bổ sung. R ở hai dòng MKT-07 bao gồm việc hoàn thiện hồ sơ, kiểm thử và thực hiện quyết định dừng hoặc chặn xuất dữ liệu; chỉ triển khai sử dụng khi có quyết định cho phép. Hai dòng đầu giả định thay đổi trong phạm vi đã giao cho từng owner; nếu thay đổi tiêu chuẩn chung hoặc phát sinh tranh chấp giữa các owner thì phải xem lại thẩm quyền.
 
 ## Phiếu chấm của quan sát viên
 
 | Tiêu chí | Điểm | Ghi chú |
 | --- | --- | --- |
-| Tách đúng hai tầng | 2 | Phần A ở Owner khi không còn tín hiệu leo thang chưa giải quyết; Phần B ở Hội đồng vì chia sẻ ra ngoài. |
+| Tách đúng hai tầng | 1 | Đã phân tích riêng bốn tín hiệu của A và B. Hiện cả hai ở Hội đồng với lý do khác nhau; căn cứ về phạm vi đồng ý của A còn chờ xác minh, cần đối chiếu lại thẩm quyền khi xem xét hồ sơ bổ sung. |
 | Mỗi quyết định một người ký | 2 | Mỗi biên bản có đúng một chức danh tại mục A, phù hợp tầng quyết định. |
 | Căn cứ pháp lý cho Phần B | 2 | Nêu điều, khoản và giải thích việc áp dụng; phân biệt phương án nhận tiền với phương án sửa đổi. |
 | Điều kiện cho Phần A | 2 | Có ít nhất hai điều kiện ghi rõ người làm, chỉ số/ngưỡng, hạn và ngày xem lại cụ thể. |
 | RACI 5 quyết định | 2 | Mỗi dòng đúng một A; thẩm quyền phù hợp phạm vi quyết định và các giả định đã ghi. |
-| Tổng | 10/10 | |
+| Tổng | 9/10 | |

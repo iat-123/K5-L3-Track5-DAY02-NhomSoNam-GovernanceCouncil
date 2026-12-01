@@ -13,11 +13,20 @@
 
 ## Vì sao ở tầng này
 
-Theo quy chế dự thảo, rủi ro pháp lý là một tín hiệu leo thang. Ghi chép hiện tại cho thấy phạm vi đồng ý và yêu cầu đối với việc sử dụng lịch sử chuyến đi chưa được xác minh đầy đủ. Vì vậy, đề xuất đưa hồ sơ lên Hội đồng để xem xét điểm vượt khỏi quyết định sử dụng thông thường của owner. Chưa có thông tin xác nhận nhu cầu ngân sách mới hoặc tranh chấp cần Ban chỉ đạo xử lý.
+Đối chiếu bốn tín hiệu leo thang tại thời điểm họp:
+
+- Chạm hơn một owner: chưa có bằng chứng về dữ liệu thuộc owner nội bộ khác; Marketing là bên đề nghị sử dụng dữ liệu chuyến đi.
+- Dữ liệu rời công ty: không nằm trong phạm vi Phần A đã mô tả. Nếu phương án triển khai phát sinh chuyển dữ liệu ra ngoài, phải xem xét lại phạm vi và thẩm quyền.
+- Rủi ro pháp lý: chưa xác minh đầy đủ phạm vi đồng ý cho việc phân tích lịch sử chuyến đi để chọn khách nhận SMS và tình trạng hồ sơ đánh giá tác động. Đây là tín hiệu leo thang của hồ sơ hiện tại.
+- Ngân sách hoặc đổi ưu tiên: hồ sơ chưa nêu yêu cầu ngân sách mới hoặc thay đổi ưu tiên.
+
+Vì vấn đề pháp lý còn chưa được xác minh, hồ sơ hiện tại được đưa lên Hội đồng dữ liệu; Chủ tịch hội đồng ký quyết định trả lại hồ sơ. Sau khi có bằng chứng giải quyết vấn đề này, việc sử dụng nội bộ cần được đối chiếu lại với phạm vi thẩm quyền của Owner. Quyết định hiện tại chưa cho phép triển khai SMS.
 
 ## Điều kiện
 
-1. DPO và Marketing, trước 10/12/2026, cung cấp nội dung thông báo và bằng chứng đồng ý có thể kiểm chứng; xác nhận 100% khách trong danh sách đề xuất có phạm vi đồng ý phù hợp với việc sử dụng dữ liệu chuyến đi để chọn đối tượng và gửi SMS.
+Các mục dưới đây là điều kiện để mở lại hồ sơ. Hoàn thành các mục này chưa tự động cho phép triển khai; phải có quyết định xem xét lại.
+
+1. DPO và Marketing, trước 10/12/2026, cung cấp nội dung thông báo và bằng chứng đồng ý có thể kiểm chứng; xác nhận 100% khách trong danh sách đề xuất có bằng chứng đồng ý bao gồm việc sử dụng dữ liệu chuyến đi để chọn đối tượng và gửi SMS, đồng thời loại các khách đã rút lại sự đồng ý khỏi danh sách.
 2. Steward, trước 11/12/2026, lập báo cáo kiểm tra danh sách: 100% số điện thoại được đưa vào danh sách gửi đạt định dạng E.164; số không chuẩn hóa được phải gắn cờ và loại khỏi danh sách gửi, giữ nguyên dữ liệu nguồn.
 3. Trưởng Data Engineering, trước 12/12/2026, cung cấp kết quả kiểm thử phân quyền, ghi log và cơ chế từ chối nhận tin; 100% tài khoản bị thu hồi quyền phải bị chặn, khách đã từ chối phải được loại trước lượt gửi tiếp theo; danh sách phục vụ gửi SMS không chứa địa chỉ đón/trả cụ thể.
 4. DPO, trước 12/12/2026, xác nhận tình trạng hồ sơ đánh giá tác động và yêu cầu lập hoặc cập nhật áp dụng cho phương án này; ghi rõ những vấn đề pháp lý còn chưa xác định.
